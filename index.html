@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="imgs/favicon.png" type="image/png"> 
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="main.js" defer></script>
+    <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+    <title>despachocontableorav</title>
+</head>
+<body>
+
+    <header class="titulo1">
+        <h1>Contactame!</h1>
+    </header>
+
+
+<div id="Whats">
+  <a href="https://wa.me/5652605476" id="lanzarcorreo" target="_blank">
+    L
+  </a>
+</div>
+
+
+
+
+
+
+  <div class="caja_formulario">
+
+<form action="https://formsubmit.co/despachocontableorav@gmail.com" method="POST" id="form_contact">
+
+
+  <input type="hidden" name="_captcha" value="false">
+  <!--<input type="hidden" name="_next" value="https://tusitio.com/gracias.html">-->
+  <input type="hidden" name="_subject" value="Nuevo mensaje desde el formulario">
+
+  <label for="nombre">Nombre:</label>
+  <input type="text" id="nombre" name="nombre" required minlength="3"  data-validation="alphanumeric" placeholder="Ingresa tu nombre completo">
+
+  <label for="correo">Correo:</label>
+  <input type="email" id="correo" name="correo" required data-validation="email" placeholder="tuemail@ejemplo.com">
+
+  <label for="telefono">Teléfono:</label>
+  <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" required data-validation="number" placeholder="Ejemplo: 5512345678">
+
+  <label for="comentarios">Comentarios:</label>
+  <textarea id="comentarios" name="comentarios" placeholder="Escribe tus comentarios..." required  data-validation="alphanumeric"></textarea>
+
+  <button type="submit">Enviar</button>
+
+
+</form>
+
+
+
+
+        
+    </div>
+
+
+    <footer>
+        <div class="pie_pagina">
+            
+            <p>Correo:despachocontableorav@gmail.com</p>
+
+        </div>
+
+
+          <div class="telefono_pie">
+            
+            <p>Tel:5652605476</p>
+
+        </div>
+    </footer>
+    
+</body>
+</html>
